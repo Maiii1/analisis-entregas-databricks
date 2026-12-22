@@ -1,0 +1,9 @@
+id_ruta,origen,destino,distancia_km
+R01,Guayaquil,Quito,420
+R02,Guayaquil,Cuenca,200
+R03,Guayaquil,Manta,195
+R04,Guayaquil,Machala,190
+R05,Guayaquil,Ambato,290
+R06,Guayaquil,Loja,415
+R07,Guayaquil,Santo Domingo,290
+R08,Guayaquil,Esmeraldas,470
